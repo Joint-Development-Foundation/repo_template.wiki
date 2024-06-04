@@ -1,4 +1,4 @@
-## Advanced Issue Labeler
+## [Advanced Issue Labeler](.github/advanced-issue-labeler.yml)
 Advanced Issue Labeler is a GitHub Action that can automatically label issues based on user input. 
 
 ### Usage
